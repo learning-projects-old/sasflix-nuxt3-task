@@ -1,0 +1,412 @@
+{
+  "schemaVersion": 1,
+  "snapshot": "2026-10-30T14:47:11.360Z",
+  "project": "test-sas",
+  "root": ".",
+  "method": "static-local-index",
+  "limitations": [
+    "Нет динамических вызовов и сетевых интеграций",
+    "Сверять sha256 и evidence.line с текущими исходниками",
+    "Наличие зависимости не доказывает работоспособность"
+  ],
+  "nodes": [
+    {
+      "id": "project:test-sas",
+      "type": "project",
+      "name": "test-sas"
+    },
+    {
+      "id": "project:test-sas/file:README.md",
+      "type": "file",
+      "path": "README.md",
+      "sha256": "1948f996a77ea5aeada733e33095efacd70bfa159339e1588046e9133720104f",
+      "bytes": 4925
+    },
+    {
+      "id": "project:test-sas/file:app.vue",
+      "type": "file",
+      "path": "app.vue",
+      "sha256": "5c2d76989f1d9a2f07796de9533240c5d7e097f418252c3b598837799afe745a",
+      "bytes": 108
+    },
+    {
+      "id": "project:test-sas/file:components/CommentItem.vue",
+      "type": "file",
+      "path": "components/CommentItem.vue",
+      "sha256": "b6ec9204f50e866a426c16c76e0d43057138fa03ff2e8943f2caad062aaff8e2",
+      "bytes": 433
+    },
+    {
+      "id": "project:test-sas/file:components/PostItem.vue",
+      "type": "file",
+      "path": "components/PostItem.vue",
+      "sha256": "b6ec9204f50e866a426c16c76e0d43057138fa03ff2e8943f2caad062aaff8e2",
+      "bytes": 433
+    },
+    {
+      "id": "project:test-sas/file:components/PostList.vue",
+      "type": "file",
+      "path": "components/PostList.vue",
+      "sha256": "b67e3a2fa1819c4d7118cd32ca1d14511776d98b9e256a8c80480b8a0f40f5fa",
+      "bytes": 265
+    },
+    {
+      "id": "project:test-sas/file:nuxt.config.ts",
+      "type": "file",
+      "path": "nuxt.config.ts",
+      "sha256": "0c8ed08554535f62c9262ac0228a3d357a509b50eb96f6c2fd05329870c610f2",
+      "bytes": 157
+    },
+    {
+      "id": "project:test-sas/file:nuxt.md",
+      "type": "file",
+      "path": "nuxt.md"
+    },
+    {
+      "id": "project:test-sas/file:package.json",
+      "type": "file",
+      "path": "package.json",
+      "sha256": "02fbd11d85635d90979c7dd7e81ee6c741d41fd1506aada9b3e60e7e5f7e04ae",
+      "bytes": 503
+    },
+    {
+      "id": "project:test-sas/file:pages/index.vue",
+      "type": "file",
+      "path": "pages/index.vue",
+      "sha256": "2a4765d9bc4cb4fc1a50b53813f66200999262218204eaf81a063f6f8f6c977a",
+      "bytes": 93
+    },
+    {
+      "id": "project:test-sas/file:pages/posts/[id].vue",
+      "type": "file",
+      "path": "pages/posts/[id].vue",
+      "sha256": "de1f1c0421635947d1a474f96d5c83b22e39a2da02ce19f782a569640a0a9227",
+      "bytes": 390
+    },
+    {
+      "id": "project:test-sas/file:pages/posts/index.vue",
+      "type": "file",
+      "path": "pages/posts/index.vue",
+      "sha256": "52a77d103b3176fa726aa9617a98d9698c8aaafd6d2344c20535028897ece4c2",
+      "bytes": 461
+    },
+    {
+      "id": "project:test-sas/file:store/posts.ts",
+      "type": "file",
+      "path": "store/posts.ts",
+      "sha256": "15dbade621a622813c4dcc7570fff7d131b9d719298d1a9349117562e812870a",
+      "bytes": 661
+    },
+    {
+      "id": "project:test-sas/file:structure.md",
+      "type": "file",
+      "path": "structure.md"
+    },
+    {
+      "id": "project:test-sas/file:types/comment.ts",
+      "type": "file",
+      "path": "types/comment.ts",
+      "sha256": "a08dd16251a573d4d5d89c43deb65bf387eef87ba5f85202da56869602a5a5cf",
+      "bytes": 105
+    },
+    {
+      "id": "project:test-sas/file:types/index.ts",
+      "type": "file",
+      "path": "types/index.ts",
+      "sha256": "0a64ac9f634863d95b67561cc1f75df54e219c1e0d4f97753c3a9bf70562ed36",
+      "bytes": 72
+    },
+    {
+      "id": "project:test-sas/file:types/post.ts",
+      "type": "file",
+      "path": "types/post.ts",
+      "sha256": "91460b118789834d300e4f889a086720d675c96aeb34c31fd1a46abd5a3bae1c",
+      "bytes": 102
+    },
+    {
+      "id": "package:npm:nuxt",
+      "type": "package",
+      "name": "nuxt",
+      "ecosystem": "npm"
+    },
+    {
+      "id": "package:npm:pinia",
+      "type": "package",
+      "name": "pinia",
+      "ecosystem": "npm"
+    },
+    {
+      "id": "package:npm:vite-plugin-eslint",
+      "type": "package",
+      "name": "vite-plugin-eslint",
+      "ecosystem": "npm"
+    },
+    {
+      "id": "package:npm:vue",
+      "type": "package",
+      "name": "vue",
+      "ecosystem": "npm"
+    },
+    {
+      "id": "package:npm:vue-router",
+      "type": "package",
+      "name": "vue-router",
+      "ecosystem": "npm"
+    },
+    {
+      "id": "package:npm:@nuxtjs/eslint-module",
+      "type": "package",
+      "name": "@nuxtjs/eslint-module",
+      "ecosystem": "npm"
+    },
+    {
+      "id": "package:npm:prettier",
+      "type": "package",
+      "name": "prettier",
+      "ecosystem": "npm"
+    }
+  ],
+  "edges": [
+    {
+      "source": "project:test-sas",
+      "target": "project:test-sas/file:README.md",
+      "relation": "contains",
+      "evidence": {
+        "path": "README.md"
+      },
+      "method": "filesystem"
+    },
+    {
+      "source": "project:test-sas",
+      "target": "project:test-sas/file:app.vue",
+      "relation": "contains",
+      "evidence": {
+        "path": "app.vue"
+      },
+      "method": "filesystem"
+    },
+    {
+      "source": "project:test-sas",
+      "target": "project:test-sas/file:components/CommentItem.vue",
+      "relation": "contains",
+      "evidence": {
+        "path": "components/CommentItem.vue"
+      },
+      "method": "filesystem"
+    },
+    {
+      "source": "project:test-sas",
+      "target": "project:test-sas/file:components/PostItem.vue",
+      "relation": "contains",
+      "evidence": {
+        "path": "components/PostItem.vue"
+      },
+      "method": "filesystem"
+    },
+    {
+      "source": "project:test-sas",
+      "target": "project:test-sas/file:components/PostList.vue",
+      "relation": "contains",
+      "evidence": {
+        "path": "components/PostList.vue"
+      },
+      "method": "filesystem"
+    },
+    {
+      "source": "project:test-sas",
+      "target": "project:test-sas/file:nuxt.config.ts",
+      "relation": "contains",
+      "evidence": {
+        "path": "nuxt.config.ts"
+      },
+      "method": "filesystem"
+    },
+    {
+      "source": "project:test-sas",
+      "target": "project:test-sas/file:nuxt.md",
+      "relation": "contains",
+      "evidence": {
+        "path": "nuxt.md"
+      },
+      "method": "filesystem"
+    },
+    {
+      "source": "project:test-sas",
+      "target": "project:test-sas/file:package.json",
+      "relation": "contains",
+      "evidence": {
+        "path": "package.json"
+      },
+      "method": "filesystem"
+    },
+    {
+      "source": "project:test-sas",
+      "target": "project:test-sas/file:pages/index.vue",
+      "relation": "contains",
+      "evidence": {
+        "path": "pages/index.vue"
+      },
+      "method": "filesystem"
+    },
+    {
+      "source": "project:test-sas",
+      "target": "project:test-sas/file:pages/posts/[id].vue",
+      "relation": "contains",
+      "evidence": {
+        "path": "pages/posts/[id].vue"
+      },
+      "method": "filesystem"
+    },
+    {
+      "source": "project:test-sas",
+      "target": "project:test-sas/file:pages/posts/index.vue",
+      "relation": "contains",
+      "evidence": {
+        "path": "pages/posts/index.vue"
+      },
+      "method": "filesystem"
+    },
+    {
+      "source": "project:test-sas",
+      "target": "project:test-sas/file:store/posts.ts",
+      "relation": "contains",
+      "evidence": {
+        "path": "store/posts.ts"
+      },
+      "method": "filesystem"
+    },
+    {
+      "source": "project:test-sas",
+      "target": "project:test-sas/file:structure.md",
+      "relation": "contains",
+      "evidence": {
+        "path": "structure.md"
+      },
+      "method": "filesystem"
+    },
+    {
+      "source": "project:test-sas",
+      "target": "project:test-sas/file:types/comment.ts",
+      "relation": "contains",
+      "evidence": {
+        "path": "types/comment.ts"
+      },
+      "method": "filesystem"
+    },
+    {
+      "source": "project:test-sas",
+      "target": "project:test-sas/file:types/index.ts",
+      "relation": "contains",
+      "evidence": {
+        "path": "types/index.ts"
+      },
+      "method": "filesystem"
+    },
+    {
+      "source": "project:test-sas",
+      "target": "project:test-sas/file:types/post.ts",
+      "relation": "contains",
+      "evidence": {
+        "path": "types/post.ts"
+      },
+      "method": "filesystem"
+    },
+    {
+      "source": "project:test-sas/file:types/index.ts",
+      "target": "project:test-sas/file:types/comment.ts",
+      "relation": "imports_local",
+      "evidence": {
+        "path": "types/index.ts",
+        "line": 2
+      },
+      "method": "lexical-existing-file"
+    },
+    {
+      "source": "project:test-sas/file:types/index.ts",
+      "target": "project:test-sas/file:types/post.ts",
+      "relation": "imports_local",
+      "evidence": {
+        "path": "types/index.ts",
+        "line": 3
+      },
+      "method": "lexical-existing-file"
+    },
+    {
+      "source": "project:test-sas/file:package.json",
+      "target": "package:npm:nuxt",
+      "relation": "declares_dependency",
+      "kind": "dependencies",
+      "evidence": {
+        "path": "package.json",
+        "line": 13
+      },
+      "method": "manifest"
+    },
+    {
+      "source": "project:test-sas/file:package.json",
+      "target": "package:npm:pinia",
+      "relation": "declares_dependency",
+      "kind": "dependencies",
+      "evidence": {
+        "path": "package.json",
+        "line": 14
+      },
+      "method": "manifest"
+    },
+    {
+      "source": "project:test-sas/file:package.json",
+      "target": "package:npm:vite-plugin-eslint",
+      "relation": "declares_dependency",
+      "kind": "dependencies",
+      "evidence": {
+        "path": "package.json",
+        "line": 15
+      },
+      "method": "manifest"
+    },
+    {
+      "source": "project:test-sas/file:package.json",
+      "target": "package:npm:vue",
+      "relation": "declares_dependency",
+      "kind": "dependencies",
+      "evidence": {
+        "path": "package.json",
+        "line": 16
+      },
+      "method": "manifest"
+    },
+    {
+      "source": "project:test-sas/file:package.json",
+      "target": "package:npm:vue-router",
+      "relation": "declares_dependency",
+      "kind": "dependencies",
+      "evidence": {
+        "path": "package.json",
+        "line": 17
+      },
+      "method": "manifest"
+    },
+    {
+      "source": "project:test-sas/file:package.json",
+      "target": "package:npm:@nuxtjs/eslint-module",
+      "relation": "declares_dependency",
+      "kind": "devDependencies",
+      "evidence": {
+        "path": "package.json",
+        "line": 20
+      },
+      "method": "manifest"
+    },
+    {
+      "source": "project:test-sas/file:package.json",
+      "target": "package:npm:prettier",
+      "relation": "declares_dependency",
+      "kind": "devDependencies",
+      "evidence": {
+        "path": "package.json",
+        "line": 21
+      },
+      "method": "manifest"
+    }
+  ]
+}
